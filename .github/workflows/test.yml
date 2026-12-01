@@ -9,12 +9,12 @@ jobs:
         os: [ubuntu-latest, macos-latest]
     steps:
     - name: Set up Go 1.13
-      uses: actions/setup-go@v1
+      uses: actions/setup-go@0caeaed6fd66a828038c2da3c0f662a42862658f # v1.1.3
       with:
         go-version: 1.13
       id: setup
     - name: Check out code into the Go module directory
-      uses: actions/checkout@v2
+      uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2.8.0
       id: checkout
     - name: add-path
       run: echo ::add-path::$(go env GOPATH)/bin
